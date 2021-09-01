@@ -1,2 +1,6 @@
 Velkommen til KanonSpil wiki!
-Dette er et spil med 2 kanonner
+Dette er et spil lavet af Fog&Friis A/S
+
+![Image not found](https://cdn.discordapp.com/attachments/633716911628091396/882588289058615346/FogFriisAS.png)
+
+Udviklere: Thor Fog, Valdemar Friis, Emil Pedersen, William Clausen
