@@ -1,0 +1,1 @@
+Organiseringen af projektet kan ses under [Projects](https://github.com/Thor02F/KanonSpil/projects)!
