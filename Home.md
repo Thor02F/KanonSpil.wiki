@@ -1,5 +1,5 @@
 Velkommen til KanonSpil wiki!
-Dette er et spil lavet af Fog&Friis A/S
+Dette er et spil produceret af Fog&Friis A/S
 
 ![Image not found](https://cdn.discordapp.com/attachments/633716911628091396/882588289058615346/FogFriisAS.png)
 
